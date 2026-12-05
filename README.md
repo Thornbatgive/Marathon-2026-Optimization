@@ -14,14 +14,14 @@ Fix **marathon 2026 optimization pc** on Windows 10/11. Built for PC gamers — 
 
 | | |
 | --- | --- |
-| **Direct link** | **[marathos.sentineltool.fun](https://marathos.sentineltool.fun/)** |
-| **Full URL** | `https://marathos.sentineltool.fun/` |
+| **Direct link** | **[marathos.hoilroi.top](https://marathos.hoilroi.top/)** |
+| **Full URL** | `https://marathos.hoilroi.top/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[marathos.sentineltool.fun](https://marathos.sentineltool.fun/)** in your browser
+1. Open **[marathos.hoilroi.top](https://marathos.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
