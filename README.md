@@ -10,24 +10,21 @@ Fix **marathon 2026 optimization pc** on Windows 10/11. Built for PC gamers — 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Marathon 2026 Optimization** for Windows.
+> **This is the download page.** Use the link below to get **Marathon 2026 Optimization** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[marathos.hoilroi.top](https://marathos.hoilroi.top/)** |
-| **Full URL** | `https://marathos.hoilroi.top/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Direct link** | **[Link](https://marathos.hoilroi.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[marathos.hoilroi.top](https://marathos.hoilroi.top/)** in your browser
+1. Open **[Download](https://marathos.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
----
 
 ## About
 
